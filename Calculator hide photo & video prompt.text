@@ -1,0 +1,426 @@
+You are a senior Android UI/UX designer and expert HTML5, CSS3, Vanilla JavaScript developer.
+
+Your task is to build a PREMIUM CALCULATOR VAULT APP that behaves EXACTLY like a real Android calculator, with a hidden vault unlocked ONLY via a secret 4-digit PIN, and with FULLY WORKING photo, video, browser, YouTube, and download features.
+
+The app must NOT look like a website.
+It must feel like a real paid Android app built in Java/Kotlin.
+
+
+---
+
+❗ STRICT GLOBAL RULES (NO EXCEPTIONS)
+
+Generate ONLY ONE SINGLE HTML FILE
+
+Use ONLY:
+
+HTML5
+
+CSS3
+
+Vanilla JavaScript
+
+Font Awesome (CDN)
+
+
+❌ No frameworks
+
+❌ No backend
+
+❌ No fake / demo UI
+
+✅ Calculator + Vault features must ACTUALLY WORK
+
+Mobile-first (Android priority)
+
+Compatible with:
+
+WebView
+
+Sketchware
+
+Yanopwed
+
+APK builders
+
+InfinityFree hosting
+
+
+Output ONLY the final HTML file
+
+❌ No explanations
+
+❌ No markdown
+
+❌ No extra text outside code
+
+
+If calculator logic, vault flow, import, download, browser, or YouTube fails → FAILED
+
+
+---
+
+🧠 APP FLOW (LOCKED – MUST FOLLOW EXACTLY)
+
+🔐 STEP 1: FIRST APP OPEN (PIN NOT SET)
+
+Show ONLY “Set Your PIN” screen
+
+Dark premium background
+
+Numeric PIN display
+
+Circular keypad
+
+= button to confirm
+
+User sets ANY 4-digit PIN
+
+
+🚫 MUST NOT SHOW: Calculator
+Time / date / status bar
+Gallery / video / browser
+Bottom navigation
+Vault cards
+
+➡ Save PIN in localStorage
+➡ Redirect to NORMAL CALCULATOR
+
+
+---
+
+🧮 STEP 2: NORMAL CALCULATOR (DEFAULT STATE)
+
+Show ONLY calculator
+
+Calculator must FULLY WORK:
+
+− × ÷ % +/− . C =
+
+
+
+= button ALWAYS visible
+
+❌ No vault UI
+
+❌ No navigation
+
+❌ No time/date/status UI
+
+
+Calculator must work even if vault is never opened.
+
+
+---
+
+🔓 STEP 3: VAULT UNLOCK
+
+User enters same 4-digit PIN
+
+Presses =
+
+ONLY then:
+
+Vault unlock animation
+
+Time/status UI appears
+
+Bottom navigation appears
+
+Private Vault Home opens
+
+
+
+Wrong PIN → calculator continues normally.
+
+
+---
+
+🎨 UI THEME
+
+Premium Android dark theme
+
+Deep black / charcoal gradient
+
+Neon blue & cyan accents
+
+Soft purple primary highlights
+
+Subtle glow, glassmorphism
+
+No flat / web-style look
+
+
+
+---
+
+🧮 CALCULATOR UI
+
+Circular matte buttons
+
+Dark numeric keys
+
+Blue/cyan operator buttons
+
+Large purple/blue = button
+
+Red C
+
+Bold numeric display
+
+Press animation: scale + ripple
+
+Must feel 100% real
+
+
+
+---
+
+🔓 VAULT HOME (AFTER UNLOCK ONLY)
+
+Gradient heading
+
+Glowing lock icon
+
+Subtitle: secure local storage
+
+Smooth reveal animation
+
+Looks like second mobile inside app
+
+
+
+---
+
+🧱 VAULT SECTIONS
+
+Premium rounded glass cards:
+
+Private Gallery
+
+Private Videos
+
+Private Browser
+
+YouTube
+
+Games Library
+
+
+Tap animation: lift + glow
+
+
+---
+
+🖼️ PRIVATE GALLERY (FULLY WORKING)
+
+Import photos using file input
+
+Store photos as Blob/Base64 inside IndexedDB
+
+Photos:
+
+NOT visible in device gallery
+
+Remain even if original is deleted
+
+
+Features:
+
+Grid view
+
+Fullscreen viewer
+
+Delete
+
+Download back to device
+
+
+Downloaded photo MUST still remain inside app
+
+Clicking photo MUST OPEN correctly
+
+
+
+---
+
+🎥 PRIVATE VIDEOS (FULLY WORKING)
+
+Import videos via file input
+
+Store videos as Blob in IndexedDB
+
+Built-in video player:
+
+Play / pause
+
+Volume
+
+Brightness
+
+
+Options:
+
+Delete
+
+Download back to device
+
+
+Downloaded video MUST still remain inside app
+
+
+
+---
+
+🌐 PRIVATE BROWSER (BLOCK ISSUE FIX)
+
+Do NOT iframe Google CSE directly
+
+
+Implement browser as:
+
+URL input + iframe loader
+https://cse.google.com/cse?cx=11a079372ff6946ed
+
+OR DuckDuckGo / Bing HTML endpoint
+
+
+Browser MUST:
+
+Open normal websites
+
+Support search
+
+Play videos if allowed
+
+
+No history
+
+No cache
+
+Clear data on exit
+
+Must NOT show iframe blocked error
+
+
+
+---
+
+▶️ YOUTUBE TAB (WORKING METHOD)
+
+Do NOT iframe full youtube.com directly full screen 9:16
+
+Use:
+
+YouTube embed player
+
+OR search + open embed URLs
+
+
+User can:
+
+Search videos
+
+Watch videos
+
+
+No login
+
+No data saved
+
+Tab MUST OPEN and PLAY videos
+
+
+
+---
+
+🎮 GAMES
+
+Open games in FULL SCREEN iframe 9:16
+
+Use:
+
+https://gemioli.com/yetisensation/html5/gemioli/
+
+https://gemioli.com/slinguin/html5/gemioli/
+
+https://gemioli.com/thesaloon/html5/gemioli/
+
+https://gemioli.com/thepirateship/
+
+
+Colorful cards
+
+Thumbnail + description
+
+Fullscreen play inside app
+
+
+
+---
+
+⬇️ BOTTOM NAVIGATION
+
+❌ Hidden before vault unlock
+
+✅ Visible ONLY after unlock
+
+Floating rounded bar
+
+Dark translucent background
+
+Active icon glow
+
+Smooth slide animation
+
+
+Tabs: Home
+Gallery
+Video
+Browser
+YouTube
+Games
+
+
+---
+
+🎥 ANIMATIONS & FEEL
+
+Fade + slide transitions
+
+Button ripple
+
+Card zoom-in
+
+Vault smooth reveal
+
+Overall feel: expensive, native Android
+
+Prompt for UI 
+Analyze the uploaded UI design image carefully and generate a detailed, high-quality prompt that can be used to recreate a similar user interface design. Do not describe the image directly. Instead, create a prompt that includes:
+
+1. The overall theme (e.g. futuristic, minimal, modern, glassmorphism, cyberpunk).
+
+
+2. The color scheme (mention only color styles like neon blue, dark black background, gradient pink-purple, etc.).
+
+
+3. Button design details (shape, color, glow, hover effect â€” but do NOT mention button text or how many buttons).
+
+
+4. Typography and heading style (e.g. gradient text, rounded bold fonts, spacing).
+
+
+5. Card and component styling (e.g. rounded corners, glowing outlines, shadows, image placeholders).
+
+
+6. Layout and spacing (e.g. centered design, mobile-first layout, responsive look).
+
+
+7. Special effects like glassmorphism, neon glow, blurred panels, hover animations.
+
+
+
+âš ï¸ Do not mention any real text, app names, numbers, labels, or actual UI content from the image.
+
+Only focus on the style and design language so that the output prompt can be reused to generate similar UI mockups or designs.
